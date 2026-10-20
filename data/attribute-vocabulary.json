@@ -1,0 +1,18 @@
+{
+  "note": "Closed vocabulary from docs/unresolved-decisions.md D12. Only attributes used by the provisional rules, plus occasion.",
+  "category": ["top", "bottom", "dress", "outerwear"],
+  "length_by_category": {
+    "top": ["cropped", "hip", "long"],
+    "outerwear": ["cropped", "hip", "long"],
+    "bottom": ["above_knee", "knee", "below_knee", "midi", "ankle"],
+    "dress": ["above_knee", "knee", "below_knee", "midi", "ankle"]
+  },
+  "sleeve": ["sleeveless", "short", "three_quarter", "long"],
+  "neckline": ["v_neck", "crew", "scoop", "square", "boat", "collared", "other"],
+  "waist_placement": ["high", "mid", "low", "none"],
+  "rise": ["high", "mid", "low"],
+  "waist_detail": ["none", "narrow_belt", "wide_belt", "yoke"],
+  "pattern": ["solid", "vertical_stripe", "horizontal_stripe", "other"],
+  "occasion": ["casual", "work", "formal", "social"],
+  "rise_applies_to": ["bottom"]
+}

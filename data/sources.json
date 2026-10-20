@@ -1,0 +1,13 @@
+{
+  "note": "Short citations copied from research/source-register.md. Access status and reliability limitations are in that file; verify against originals before citing.",
+  "sources": {
+    "S01": {"citation": "Thompson & Mikellidou (2011), i-Perception 2(1):69-76", "url": "https://doi.org/10.1068/i0405", "type": "Peer-reviewed research (abstract only read)"},
+    "S02": {"citation": "Koutsoumpis, Economou & van der Burg (2021), Perception 50(9):741-756", "url": "https://doi.org/10.1177/03010066211038158", "type": "Peer-reviewed research (abstract only read)"},
+    "S03": {"citation": "Swami & Harris (2012), Social Behavior and Personality 40(8):1239-1244", "url": "https://doi.org/10.2224/sbp.2012.40.8.1239", "type": "Peer-reviewed research (abstract only read)"},
+    "S04": {"citation": "Ashida, Kuraguchi & Miyoshi (2013), i-Perception 4(5):347-351", "url": "https://doi.org/10.1068/i0595rep", "type": "Peer-reviewed brief report (abstract only read)"},
+    "S05": {"citation": "Roueche & Shirley, Utah State University Extension, Elements of Design for Clothing and Textiles (2010)", "url": "https://extension.usu.edu/research/elements-of-design", "type": "University extension fact sheet"},
+    "S06": {"citation": "Lujan (rev.), NMSU Extension, Fashion Feasibility, Guide C-312 (2013)", "url": "https://pubs.nmsu.edu/_c/C312/", "type": "University extension guide"},
+    "S07": {"citation": "Inside Out Style blog, The Formula For Flattering Top and Skirt Lengths (2025)", "url": "https://insideoutstyleblog.com/2025/10/the-formula-for-flattering-top-and-skirt-lengths.html", "type": "Commercial styling website (professional convention)"},
+    "S08": {"citation": "Lamport, Inside Out Style blog, What to Do with Conflicting Figure Flattery Advice (2019)", "url": "https://insideoutstyleblog.com/2019/11/what-to-do-with-conflicting-figure-flattery-advice.html", "type": "Commercial styling website (opinion)"}
+  }
+}

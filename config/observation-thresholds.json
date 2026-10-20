@@ -1,0 +1,28 @@
+{
+  "status": "PLACEHOLDER heuristics. Not derived from evidence and not validated. Adjust after testing on consented sample photos (docs/unresolved-decisions.md, D3).",
+  "required_landmarks": {
+    "left_shoulder": 11,
+    "right_shoulder": 12,
+    "left_hip": 23,
+    "right_hip": 24,
+    "left_ankle": 27,
+    "right_ankle": 28
+  },
+  "min_visibility": 0.5,
+  "frame_tolerance": 0.01,
+  "min_body_span_fraction": 0.4,
+  "min_shoulder_to_upper_body_ratio": 0.25,
+  "torso_leg_ratio": {
+    "legs_longer_below": 0.5,
+    "upper_longer_above": 0.7
+  },
+  "shoulder_hip_ratio": {
+    "hips_broader_below": 1.8,
+    "shoulders_broader_above": 2.6
+  },
+  "near_boundary_relative_margin": 0.05,
+  "quality_bands": {
+    "high": 0.9,
+    "medium": 0.7
+  }
+}

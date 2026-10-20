@@ -1,0 +1,20 @@
+{
+  "disclosure": "SAMPLE DATA. These garments are invented for demonstration. They are not photographs, not real products, and not evidence of anything.",
+  "items": [
+    {"id": "top-01", "name": "Sample cropped boxy tee", "category": "top", "length": "cropped", "sleeve": "short", "neckline": "crew", "waist_placement": "none", "waist_detail": "none", "pattern": "solid", "occasions": ["casual"]},
+    {"id": "top-02", "name": "Sample V-neck knit, hip length", "category": "top", "length": "hip", "sleeve": "three_quarter", "neckline": "v_neck", "waist_placement": "none", "waist_detail": "none", "pattern": "solid", "occasions": ["casual", "work"]},
+    {"id": "top-03", "name": "Sample long tunic shirt", "category": "top", "length": "long", "sleeve": "long", "neckline": "collared", "waist_placement": "none", "waist_detail": "none", "pattern": "solid", "occasions": ["casual", "work"]},
+    {"id": "top-04", "name": "Sample blouse with wide belt", "category": "top", "length": "hip", "sleeve": "short", "neckline": "scoop", "waist_placement": "high", "waist_detail": "wide_belt", "pattern": "solid", "occasions": ["work", "social"]},
+    {"id": "top-05", "name": "Sample yoke-detail shirt", "category": "top", "length": "hip", "sleeve": "three_quarter", "neckline": "collared", "waist_placement": "mid", "waist_detail": "yoke", "pattern": "solid", "occasions": ["work", "casual"]},
+    {"id": "top-06", "name": "Sample striped tee", "category": "top", "length": "hip", "sleeve": "short", "neckline": "crew", "waist_placement": "none", "waist_detail": "none", "pattern": "horizontal_stripe", "occasions": ["casual"]},
+    {"id": "outer-01", "name": "Sample short jacket", "category": "outerwear", "length": "cropped", "sleeve": "long", "neckline": "collared", "waist_placement": "none", "waist_detail": "none", "pattern": "solid", "occasions": ["casual", "work"]},
+    {"id": "outer-02", "name": "Sample long coat", "category": "outerwear", "length": "long", "sleeve": "long", "neckline": "collared", "waist_placement": "none", "waist_detail": "none", "pattern": "solid", "occasions": ["work", "formal"]},
+    {"id": "dress-01", "name": "Sample knee-length dress, high waist", "category": "dress", "length": "knee", "sleeve": "short", "neckline": "v_neck", "waist_placement": "high", "waist_detail": "wide_belt", "pattern": "solid", "occasions": ["work", "social"]},
+    {"id": "dress-02", "name": "Sample midi dress", "category": "dress", "length": "midi", "sleeve": "three_quarter", "neckline": "scoop", "waist_placement": "mid", "waist_detail": "narrow_belt", "pattern": "solid", "occasions": ["social", "formal"]},
+    {"id": "dress-03", "name": "Sample ankle-length dress", "category": "dress", "length": "ankle", "sleeve": "sleeveless", "neckline": "square", "waist_placement": "low", "waist_detail": "none", "pattern": "solid", "occasions": ["social", "formal"]},
+    {"id": "bottom-01", "name": "Sample high-rise trousers", "category": "bottom", "length": "ankle", "rise": "high", "waist_placement": "high", "waist_detail": "none", "pattern": "solid", "occasions": ["work", "casual"]},
+    {"id": "bottom-02", "name": "Sample low-rise jeans", "category": "bottom", "length": "ankle", "rise": "low", "waist_placement": "low", "waist_detail": "none", "pattern": "solid", "occasions": ["casual"]},
+    {"id": "bottom-03", "name": "Sample A-line skirt, above knee", "category": "bottom", "length": "above_knee", "rise": "mid", "waist_placement": "mid", "waist_detail": "none", "pattern": "solid", "occasions": ["casual", "work"]},
+    {"id": "bottom-04", "name": "Sample high-waist midi skirt", "category": "bottom", "length": "midi", "rise": "high", "waist_placement": "high", "waist_detail": "wide_belt", "pattern": "solid", "occasions": ["work", "social"]}
+  ]
+}

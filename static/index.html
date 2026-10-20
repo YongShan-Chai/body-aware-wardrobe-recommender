@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proportion-guided wardrobe recommender (prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Proportion-guided wardrobe recommender</h1>
+  <p class="banner" id="banner" role="note"></p>
+</header>
+
+<main>
+  <section id="step-consent" aria-labelledby="h-consent">
+    <h2 id="h-consent">1. Before you start</h2>
+    <p>This prototype can analyse one frontal full-body photo to estimate a few visible proportion observations.
+       The photo is resized in your browser, analysed in memory on this computer, and not saved. Only the
+       observations you confirm are used. You can skip the photo and enter observations yourself.</p>
+    <label class="check"><input type="checkbox" id="consent"> I am 18 or over, and I have read the privacy notice above.</label>
+  </section>
+
+  <section id="step-photo" aria-labelledby="h-photo">
+    <h2 id="h-photo">2. Photo (optional)</h2>
+    <p>Stand straight, facing the camera, with your whole body in view, arms slightly away from the body, one person only.</p>
+    <div class="row">
+      <input type="file" id="photo" accept="image/jpeg,image/png" disabled>
+      <button type="button" id="skip" disabled>Skip photo and enter manually</button>
+    </div>
+    <p id="photo-status" role="status"></p>
+    <ul id="failures" class="failures"></ul>
+  </section>
+
+  <section id="step-observations" aria-labelledby="h-obs" hidden>
+    <h2 id="h-obs">3. Confirm or change your observations</h2>
+    <p id="estimate-note" class="note"></p>
+    <p id="quality" class="quality"></p>
+    <div id="obs-form" class="grid"></div>
+    <details id="technical"><summary>Technical detail (for testing)</summary><pre id="technical-pre"></pre></details>
+  </section>
+
+  <section id="step-wardrobe" aria-labelledby="h-wardrobe" hidden>
+    <h2 id="h-wardrobe">4. Wardrobe</h2>
+    <p class="sample-banner" id="sample-banner"></p>
+    <div class="row"><button type="button" id="reset-sample">Reset to sample wardrobe</button>
+      <button type="button" id="clear-wardrobe">Remove all items</button></div>
+    <table id="wardrobe-table"><thead><tr><th>Name</th><th>Category</th><th>Attributes</th><th>Occasions</th><th></th></tr></thead><tbody></tbody></table>
+    <details id="item-details"><summary id="item-summary">Add an item</summary>
+      <form id="item-form" class="grid"></form>
+      <p id="item-errors" class="errors" role="alert"></p>
+    </details>
+  </section>
+
+  <section id="step-choose" aria-labelledby="h-choose" hidden>
+    <h2 id="h-choose">5. Objective and occasion</h2>
+    <div class="grid">
+      <label>Styling objective <select id="objective"></select></label>
+      <label>Occasion <select id="occasion"></select></label>
+    </div>
+    <p id="objective-note" class="note"></p>
+    <button type="button" id="go" class="primary">Show recommendations</button>
+    <p id="reco-errors" class="errors" role="alert"></p>
+  </section>
+
+  <section id="step-results" aria-labelledby="h-results" hidden>
+    <h2 id="h-results">Results</h2>
+    <p id="results-banner" class="banner"></p>
+    <p id="results-message"></p>
+    <div id="results"></div>
+    <details id="others"><summary>Other items and why they scored as they did</summary><div id="others-body"></div></details>
+    <details id="skipped-rules"><summary>Rules not applied</summary><ul id="skipped-rules-body"></ul></details>
+    <p id="disclaimer" class="note"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

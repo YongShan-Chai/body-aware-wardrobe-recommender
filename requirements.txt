@@ -1,0 +1,8 @@
+# Versions installed and tested on Windows 11, Python 3.14.2 (2026-10-21)
+mediapipe==1.1.1
+opencv-python-headless==5.0.0.93
+numpy==2.5.4
+fastapi==0.154.0
+uvicorn==0.54.0
+httpx==0.28.1
+pytest==9.1.1
