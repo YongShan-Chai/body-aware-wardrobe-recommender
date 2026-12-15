@@ -1,0 +1,24 @@
+# Python bytecode and caches (generated on every run, specific to one Python version)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local virtual environment
+.venv/
+venv/
+
+# Local tool / editor settings (personal, not part of the project)
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# Secrets and local configuration
+.env
+.env.*
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Note: models/pose_landmarker_lite.task is kept under version control on purpose,
+# because tests/test_api_and_privacy.py uses it. See README "Installation".
